@@ -1,0 +1,24 @@
+
+import os
+
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+NUM_WORKERS = 2
+PIN_MEMORY = True
+BATCH_SIZE = 64
+
+CIFAR10_CLASSES = 10
+CIFAR10_MEAN = [0.4914, 0.4822, 0.4465]
+CIFAR10_STD = [0.2470, 0.2435, 0.2616]
+
+TINY_IMAGENET_CLASSES = 200
+TINY_IMAGENET_MEAN = [0.485, 0.456, 0.406]
+TINY_IMAGENET_STD = [0.229, 0.224, 0.225]
+
+LR_CANDIDATES = [0.1, 0.01, 0.001]
+MOMENTUM_CANDIDATES = [0.0, 0.5, 0.9]
+
+SCALES_TO_TEST = [0.5, 1.0, 2.0]
+
